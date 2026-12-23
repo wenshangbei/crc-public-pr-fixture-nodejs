@@ -1,0 +1,763 @@
+{
+  "buildUID": "f035d212-60ee-417f-a049-94ff17f34745",
+  "delta": {
+    "acl.aarch64": [
+      null,
+      "0:2.4.0-2.el9"
+    ],
+    "alternatives.aarch64": [
+      null,
+      "0:1.24-2.el9"
+    ],
+    "attr.aarch64": [
+      null,
+      "0:2.6.0-2.el9"
+    ],
+    "audit-libs.aarch64": [
+      null,
+      "0:3.1.5-9.el9"
+    ],
+    "basesystem.noarch": [
+      null,
+      "0:11-13.el9"
+    ],
+    "bash.aarch64": [
+      null,
+      "0:5.1.8-9.el9"
+    ],
+    "bzip2-libs.aarch64": [
+      null,
+      "0:1.0.8-11.el9"
+    ],
+    "ca-certificates.noarch": [
+      null,
+      "0:2026.2.92_v9.0.319-90.3.el9_8"
+    ],
+    "coreutils-single.aarch64": [
+      null,
+      "0:8.32-43.el9"
+    ],
+    "cracklib-dicts.aarch64": [
+      null,
+      "0:2.9.6-28.el9"
+    ],
+    "cracklib.aarch64": [
+      null,
+      "0:2.9.6-28.el9"
+    ],
+    "crypto-policies-scripts.noarch": [
+      null,
+      "0:20260714-1.git65b74f7.el9"
+    ],
+    "crypto-policies.noarch": [
+      null,
+      "0:20260714-1.git65b74f7.el9"
+    ],
+    "curl-minimal.aarch64": [
+      null,
+      "0:7.76.1-44.el9_9.1"
+    ],
+    "cyrus-sasl-lib.aarch64": [
+      null,
+      "0:2.1.27-22.el9"
+    ],
+    "dbus-broker.aarch64": [
+      null,
+      "0:28-10.el9_9"
+    ],
+    "dbus-common.noarch": [
+      null,
+      "1:1.12.20-10.el9"
+    ],
+    "dbus-libs.aarch64": [
+      null,
+      "1:1.12.20-10.el9"
+    ],
+    "dbus.aarch64": [
+      null,
+      "1:1.12.20-10.el9"
+    ],
+    "dejavu-sans-fonts.noarch": [
+      null,
+      "0:2.37-18.el9"
+    ],
+    "dmidecode.aarch64": [
+      null,
+      "1:3.6-2.el9"
+    ],
+    "dnf-data.noarch": [
+      null,
+      "0:4.14.0-37.el9"
+    ],
+    "dnf.noarch": [
+      null,
+      "0:4.14.0-37.el9"
+    ],
+    "elfutils-default-yama-scope.noarch": [
+      null,
+      "0:0.195-1.el9"
+    ],
+    "elfutils-libelf.aarch64": [
+      null,
+      "0:0.195-1.el9"
+    ],
+    "elfutils-libs.aarch64": [
+      null,
+      "0:0.195-1.el9"
+    ],
+    "expat.aarch64": [
+      null,
+      "0:2.5.0-9.el9_9.8"
+    ],
+    "file-libs.aarch64": [
+      null,
+      "0:5.39-19.el9"
+    ],
+    "filesystem.aarch64": [
+      null,
+      "0:3.16-5.el9"
+    ],
+    "findutils.aarch64": [
+      null,
+      "1:4.8.0-7.el9"
+    ],
+    "fonts-filesystem.noarch": [
+      null,
+      "1:2.0.5-7.el9.1"
+    ],
+    "gawk.aarch64": [
+      null,
+      "0:5.1.0-7.el9"
+    ],
+    "gdb-gdbserver.aarch64": [
+      null,
+      "0:17.2-4.el9_9"
+    ],
+    "gdbm-libs.aarch64": [
+      null,
+      "1:1.23-1.el9"
+    ],
+    "glib2.aarch64": [
+      null,
+      "0:2.68.4-29.el9_9.2"
+    ],
+    "glibc-common.aarch64": [
+      null,
+      "0:2.34-290.el9_9.2"
+    ],
+    "glibc-minimal-langpack.aarch64": [
+      null,
+      "0:2.34-290.el9_9.2"
+    ],
+    "glibc.aarch64": [
+      null,
+      "0:2.34-290.el9_9.2"
+    ],
+    "gmp.aarch64": [
+      null,
+      "1:6.2.0-13.el9"
+    ],
+    "gnupg2.aarch64": [
+      null,
+      "0:2.3.3-5.el9_7"
+    ],
+    "gnutls.aarch64": [
+      null,
+      "0:3.8.10-9.el9_8"
+    ],
+    "gobject-introspection.aarch64": [
+      null,
+      "0:1.68.0-11.el9"
+    ],
+    "gpg-pubkey.(none)": [
+      null,
+      "0:fd431d51-4ae0493b"
+    ],
+    "gpgme.aarch64": [
+      null,
+      "0:1.15.1-6.el9"
+    ],
+    "grep.aarch64": [
+      null,
+      "0:3.6-5.el9"
+    ],
+    "gzip.aarch64": [
+      null,
+      "0:1.12-2.el9_8"
+    ],
+    "ima-evm-utils.aarch64": [
+      null,
+      "0:1.6.2-4.el9"
+    ],
+    "iproute.aarch64": [
+      null,
+      "0:6.17.0-3.el9"
+    ],
+    "json-c.aarch64": [
+      null,
+      "0:0.14-11.el9"
+    ],
+    "json-glib.aarch64": [
+      null,
+      "0:1.6.6-1.el9_9.1"
+    ],
+    "keyutils-libs.aarch64": [
+      null,
+      "0:1.6.3-1.el9"
+    ],
+    "keyutils.aarch64": [
+      null,
+      "0:1.6.3-1.el9"
+    ],
+    "kmod-libs.aarch64": [
+      null,
+      "0:28-11.el9"
+    ],
+    "krb5-libs.aarch64": [
+      null,
+      "0:1.21.1-10.el9_9.2"
+    ],
+    "langpacks-core-en.noarch": [
+      null,
+      "0:3.0-16.el9"
+    ],
+    "langpacks-core-font-en.noarch": [
+      null,
+      "0:3.0-16.el9"
+    ],
+    "langpacks-en.noarch": [
+      null,
+      "0:3.0-16.el9"
+    ],
+    "libacl.aarch64": [
+      null,
+      "0:2.4.0-2.el9"
+    ],
+    "libarchive.aarch64": [
+      null,
+      "0:3.5.3-11.el9_8"
+    ],
+    "libassuan.aarch64": [
+      null,
+      "0:2.5.5-3.el9"
+    ],
+    "libattr.aarch64": [
+      null,
+      "0:2.6.0-2.el9"
+    ],
+    "libblkid.aarch64": [
+      null,
+      "0:2.37.4-28.el9_9.1"
+    ],
+    "libbpf.aarch64": [
+      null,
+      "2:1.5.0-3.el9"
+    ],
+    "libcap-ng.aarch64": [
+      null,
+      "0:0.8.2-7.el9"
+    ],
+    "libcap.aarch64": [
+      null,
+      "0:2.48-10.el9_8.1"
+    ],
+    "libcom_err.aarch64": [
+      null,
+      "0:1.46.5-8.el9"
+    ],
+    "libcomps.aarch64": [
+      null,
+      "0:0.1.18-1.el9"
+    ],
+    "libcurl-minimal.aarch64": [
+      null,
+      "0:7.76.1-44.el9_9.1"
+    ],
+    "libdb.aarch64": [
+      null,
+      "0:5.3.28-57.el9_6"
+    ],
+    "libdnf-plugin-subscription-manager.aarch64": [
+      null,
+      "0:1.29.55-1.el9"
+    ],
+    "libdnf.aarch64": [
+      null,
+      "0:0.69.0-20.el9"
+    ],
+    "libeconf.aarch64": [
+      null,
+      "0:0.4.1-7.el9_8"
+    ],
+    "libevent.aarch64": [
+      null,
+      "0:2.1.13-1.el9_8"
+    ],
+    "libfdisk.aarch64": [
+      null,
+      "0:2.37.4-28.el9_9.1"
+    ],
+    "libffi.aarch64": [
+      null,
+      "0:3.4.2-8.el9"
+    ],
+    "libgcc.aarch64": [
+      null,
+      "0:11.5.0-17.el9_9"
+    ],
+    "libgcrypt.aarch64": [
+      null,
+      "0:1.10.0-13.el9_8"
+    ],
+    "libgomp.aarch64": [
+      null,
+      "0:11.5.0-17.el9_9"
+    ],
+    "libgpg-error.aarch64": [
+      null,
+      "0:1.42-5.el9"
+    ],
+    "libidn2.aarch64": [
+      null,
+      "0:2.3.0-7.el9"
+    ],
+    "libksba.aarch64": [
+      null,
+      "0:1.5.1-7.el9"
+    ],
+    "libmnl.aarch64": [
+      null,
+      "0:1.0.4-16.el9_4"
+    ],
+    "libmodulemd.aarch64": [
+      null,
+      "0:2.13.0-3.el9_9"
+    ],
+    "libmount.aarch64": [
+      null,
+      "0:2.37.4-28.el9_9.1"
+    ],
+    "libnghttp2.aarch64": [
+      null,
+      "0:1.43.0-8.el9"
+    ],
+    "libpwquality.aarch64": [
+      null,
+      "0:1.4.4-8.el9"
+    ],
+    "librepo.aarch64": [
+      null,
+      "0:1.19.0-1.el9"
+    ],
+    "libreport-filesystem.noarch": [
+      null,
+      "0:2.15.2-6.el9"
+    ],
+    "librhsm.aarch64": [
+      null,
+      "0:0.0.3-9.el9"
+    ],
+    "libseccomp.aarch64": [
+      null,
+      "0:2.5.6-1.el9"
+    ],
+    "libselinux.aarch64": [
+      null,
+      "0:3.6-4.el9"
+    ],
+    "libsemanage.aarch64": [
+      null,
+      "0:3.6-5.el9_6"
+    ],
+    "libsepol.aarch64": [
+      null,
+      "0:3.6-3.el9"
+    ],
+    "libsigsegv.aarch64": [
+      null,
+      "0:2.13-4.el9"
+    ],
+    "libsmartcols.aarch64": [
+      null,
+      "0:2.37.4-28.el9_9.1"
+    ],
+    "libsolv.aarch64": [
+      null,
+      "0:0.7.24-6.el9_8"
+    ],
+    "libstdc++.aarch64": [
+      null,
+      "0:11.5.0-17.el9_9"
+    ],
+    "libtasn1.aarch64": [
+      null,
+      "0:4.16.0-10.el9_8"
+    ],
+    "libtool-ltdl.aarch64": [
+      null,
+      "0:2.4.6-46.el9"
+    ],
+    "libunistring.aarch64": [
+      null,
+      "0:0.9.10-15.el9"
+    ],
+    "libuser.aarch64": [
+      null,
+      "0:0.63-17.el9"
+    ],
+    "libutempter.aarch64": [
+      null,
+      "0:1.2.1-6.el9"
+    ],
+    "libuuid.aarch64": [
+      null,
+      "0:2.37.4-28.el9_9.1"
+    ],
+    "libverto.aarch64": [
+      null,
+      "0:0.3.2-3.el9"
+    ],
+    "libxcrypt.aarch64": [
+      null,
+      "0:4.4.18-3.el9"
+    ],
+    "libxml2.aarch64": [
+      null,
+      "0:2.9.13-18.el9_9.1"
+    ],
+    "libyaml.aarch64": [
+      null,
+      "0:0.2.5-7.el9"
+    ],
+    "libzstd.aarch64": [
+      null,
+      "0:1.5.5-1.el9_9.1"
+    ],
+    "lua-libs.aarch64": [
+      null,
+      "0:5.4.4-4.el9"
+    ],
+    "lz4-libs.aarch64": [
+      null,
+      "0:1.9.3-5.el9"
+    ],
+    "mpfr.aarch64": [
+      null,
+      "0:4.1.0-10.el9"
+    ],
+    "ncurses-base.noarch": [
+      null,
+      "0:6.2-12.20210508.el9"
+    ],
+    "ncurses-libs.aarch64": [
+      null,
+      "0:6.2-12.20210508.el9"
+    ],
+    "nettle.aarch64": [
+      null,
+      "0:3.10.1-1.el9"
+    ],
+    "npth.aarch64": [
+      null,
+      "0:1.6-8.el9"
+    ],
+    "openldap.aarch64": [
+      null,
+      "0:2.6.13-1.el9"
+    ],
+    "openssl-fips-provider-so.aarch64": [
+      null,
+      "0:3.0.7-11.el9_8"
+    ],
+    "openssl-fips-provider.aarch64": [
+      null,
+      "0:3.0.7-11.el9_8"
+    ],
+    "openssl-libs.aarch64": [
+      null,
+      "1:3.5.10-1.el9_9"
+    ],
+    "openssl.aarch64": [
+      null,
+      "1:3.5.10-1.el9_9"
+    ],
+    "p11-kit-trust.aarch64": [
+      null,
+      "0:0.26.4-1.el9_8"
+    ],
+    "p11-kit.aarch64": [
+      null,
+      "0:0.26.4-1.el9_8"
+    ],
+    "pam.aarch64": [
+      null,
+      "0:1.5.1-29.el9"
+    ],
+    "passwd.aarch64": [
+      null,
+      "0:0.80-12.el9"
+    ],
+    "pcre.aarch64": [
+      null,
+      "0:8.44-4.el9"
+    ],
+    "pcre2-syntax.noarch": [
+      null,
+      "0:10.40-7.el9_8"
+    ],
+    "pcre2.aarch64": [
+      null,
+      "0:10.40-7.el9_8"
+    ],
+    "popt.aarch64": [
+      null,
+      "0:1.18-8.el9"
+    ],
+    "psmisc.aarch64": [
+      null,
+      "0:23.4-3.el9"
+    ],
+    "python3-chardet.noarch": [
+      null,
+      "0:4.0.0-5.el9"
+    ],
+    "python3-cloud-what.aarch64": [
+      null,
+      "0:1.29.55-1.el9"
+    ],
+    "python3-dateutil.noarch": [
+      null,
+      "1:2.9.0.post0-1.el9_7"
+    ],
+    "python3-dbus.aarch64": [
+      null,
+      "0:1.2.18-2.el9"
+    ],
+    "python3-decorator.noarch": [
+      null,
+      "0:4.4.2-6.el9"
+    ],
+    "python3-dnf-plugins-core.noarch": [
+      null,
+      "0:4.3.0-27.el9"
+    ],
+    "python3-dnf.noarch": [
+      null,
+      "0:4.14.0-37.el9"
+    ],
+    "python3-gobject-base-noarch.noarch": [
+      null,
+      "0:3.40.1-6.el9"
+    ],
+    "python3-gobject-base.aarch64": [
+      null,
+      "0:3.40.1-6.el9"
+    ],
+    "python3-gpg.aarch64": [
+      null,
+      "0:1.15.1-6.el9"
+    ],
+    "python3-hawkey.aarch64": [
+      null,
+      "0:0.69.0-20.el9"
+    ],
+    "python3-idna.noarch": [
+      null,
+      "0:2.10-8.el9_8"
+    ],
+    "python3-iniparse.noarch": [
+      null,
+      "0:0.4-45.el9"
+    ],
+    "python3-inotify.noarch": [
+      null,
+      "0:0.9.6-25.el9"
+    ],
+    "python3-libcomps.aarch64": [
+      null,
+      "0:0.1.18-1.el9"
+    ],
+    "python3-libdnf.aarch64": [
+      null,
+      "0:0.69.0-20.el9"
+    ],
+    "python3-librepo.aarch64": [
+      null,
+      "0:1.19.0-1.el9"
+    ],
+    "python3-libs.aarch64": [
+      null,
+      "0:3.9.25-17.el9_9.1"
+    ],
+    "python3-pip-wheel.noarch": [
+      null,
+      "0:21.3.1-2.el9_8"
+    ],
+    "python3-pysocks.noarch": [
+      null,
+      "0:1.7.1-12.el9"
+    ],
+    "python3-requests.noarch": [
+      null,
+      "0:2.25.1-10.el9_6"
+    ],
+    "python3-rpm.aarch64": [
+      null,
+      "0:4.16.1.3-45.el9_9"
+    ],
+    "python3-setuptools-wheel.noarch": [
+      null,
+      "0:53.0.0-15.el9"
+    ],
+    "python3-setuptools.noarch": [
+      null,
+      "0:53.0.0-15.el9"
+    ],
+    "python3-six.noarch": [
+      null,
+      "0:1.15.0-9.el9"
+    ],
+    "python3-subscription-manager-rhsm.aarch64": [
+      null,
+      "0:1.29.55-1.el9"
+    ],
+    "python3-systemd.aarch64": [
+      null,
+      "0:234-19.el9"
+    ],
+    "python3-urllib3.noarch": [
+      null,
+      "0:1.26.5-8.el9_8.2"
+    ],
+    "python3.aarch64": [
+      null,
+      "0:3.9.25-17.el9_9.1"
+    ],
+    "readline.aarch64": [
+      null,
+      "0:8.1-4.el9"
+    ],
+    "redhat-release.aarch64": [
+      null,
+      "0:9.9-1.0.el9"
+    ],
+    "rootfiles.noarch": [
+      null,
+      "0:8.1-35.el9"
+    ],
+    "rpm-build-libs.aarch64": [
+      null,
+      "0:4.16.1.3-45.el9_9"
+    ],
+    "rpm-libs.aarch64": [
+      null,
+      "0:4.16.1.3-45.el9_9"
+    ],
+    "rpm-sign-libs.aarch64": [
+      null,
+      "0:4.16.1.3-45.el9_9"
+    ],
+    "rpm.aarch64": [
+      null,
+      "0:4.16.1.3-45.el9_9"
+    ],
+    "sed.aarch64": [
+      null,
+      "0:4.8-10.el9"
+    ],
+    "setup.noarch": [
+      null,
+      "0:2.13.7-10.el9"
+    ],
+    "shadow-utils.aarch64": [
+      null,
+      "2:4.9-17.el9"
+    ],
+    "sqlite-libs.aarch64": [
+      null,
+      "0:3.34.1-12.el9_9"
+    ],
+    "subscription-manager-rhsm-certificates.noarch": [
+      null,
+      "0:20220623-1.el9"
+    ],
+    "subscription-manager.aarch64": [
+      null,
+      "0:1.29.55-1.el9"
+    ],
+    "systemd-libs.aarch64": [
+      null,
+      "0:252-79.el9_9.1"
+    ],
+    "systemd-pam.aarch64": [
+      null,
+      "0:252-79.el9_9.1"
+    ],
+    "systemd-rpm-macros.noarch": [
+      null,
+      "0:252-79.el9_9.1"
+    ],
+    "systemd.aarch64": [
+      null,
+      "0:252-79.el9_9.1"
+    ],
+    "tar.aarch64": [
+      null,
+      "2:1.34-13.el9_8"
+    ],
+    "tpm2-tss.aarch64": [
+      null,
+      "0:3.2.3-1.el9"
+    ],
+    "tzdata.noarch": [
+      null,
+      "0:2026f-1.el9_9"
+    ],
+    "usermode.aarch64": [
+      null,
+      "0:1.114-7.el9"
+    ],
+    "util-linux-core.aarch64": [
+      null,
+      "0:2.37.4-28.el9_9.1"
+    ],
+    "util-linux.aarch64": [
+      null,
+      "0:2.37.4-28.el9_9.1"
+    ],
+    "vim-minimal.aarch64": [
+      null,
+      "2:8.2.2637-44.el9_9"
+    ],
+    "virt-what.aarch64": [
+      null,
+      "0:1.27-2.el9"
+    ],
+    "which.aarch64": [
+      null,
+      "0:2.21-30.el9_6"
+    ],
+    "xz-libs.aarch64": [
+      null,
+      "0:5.2.5-8.el9_9.1"
+    ],
+    "yum.noarch": [
+      null,
+      "0:4.14.0-37.el9"
+    ],
+    "zlib.aarch64": [
+      null,
+      "0:1.2.11-40.el9"
+    ]
+  },
+  "digest": "sha256:f5460d07740a7ee5a465543283c3d026b082f1206507c2ebb8b103853cbc6721",
+  "parent": "sha256:e0396cc57d602ca96ce5ff623f291a411b4fe478b6359b2d54bb822ea0d2d56c",
+  "scan": {
+    "at": "2026-12-23T13:55:06.708066+00:00",
+    "mode": "simulated",
+    "policy": "crc-xray-v1",
+    "status": "pass",
+    "subject": "sha256:f5460d07740a7ee5a465543283c3d026b082f1206507c2ebb8b103853cbc6721"
+  },
+  "source": "b08678a5660b11e2bc1da8f9dc41066a1ef3d315"
+}
